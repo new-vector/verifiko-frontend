@@ -249,13 +249,6 @@ export function FeaturesHero() {
             animate="show"
             className="flex-1 text-center lg:text-left max-w-2xl"
           >
-            <motion.div variants={fadeUp}>
-              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gray-100 text-xs font-medium text-gray-600 mb-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Platform Features
-              </span>
-            </motion.div>
-
             <motion.h1
               variants={fadeUp}
               className="text-4xl sm:text-5xl md:text-6xl lg:text-[64px] font-semibold leading-[1.1] tracking-tight text-gray-900 mb-6"

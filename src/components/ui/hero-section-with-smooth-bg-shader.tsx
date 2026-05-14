@@ -67,7 +67,7 @@ export function HeroSection({
 
   return (
     <section className={`relative w-full min-h-screen overflow-hidden bg-background flex items-center justify-center ${className}`}>
-      <div className="fixed inset-0 w-screen h-screen">
+      <div className="absolute inset-0 w-full h-full">
         {/* Static CSS gradient fallback, visible instantly, no JS required */}
         <div
           className="absolute inset-0"
@@ -92,7 +92,7 @@ export function HeroSection({
           </div>
         )}
       </div>
-      
+
       {/* Directional spotlight effect */}
       <div className="absolute inset-0 z-[5] pointer-events-none" style={{
         background: "radial-gradient(ellipse 60% 50% at 50% 40%, rgba(255,255,255,0.12) 0%, transparent 70%)",

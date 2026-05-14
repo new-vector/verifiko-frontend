@@ -60,13 +60,10 @@ export function Navbar() {
             {/* Logo */}
             <motion.a
               href="/"
-              className="flex items-center gap-2 cursor-pointer"
+              className="flex items-center cursor-pointer"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-teal-400 to-emerald-500 flex items-center justify-center">
-                <span className="text-white text-sm font-bold">V</span>
-              </div>
               <span className="text-lg font-semibold text-gray-900 tracking-tight">
                 Verifiko
               </span>

@@ -121,7 +121,8 @@ export function TestimonialsColumn({
 
 export default function TestimonialsSection() {
   return (
-    <section className="relative w-full py-20 sm:py-28 bg-white overflow-hidden">
+    <section className="relative w-full bg-white overflow-hidden">
+      {/* Top divider line */}
       <div
         className="absolute top-0 left-0 right-0 h-px"
         style={{
@@ -130,48 +131,46 @@ export default function TestimonialsSection() {
         }}
       />
 
-      <div className="max-w-7xl mx-auto px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center justify-center max-w-xl mx-auto mb-12"
-        >
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gray-100 text-xs font-medium text-gray-600 mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-teal-500 animate-pulse" />
-            Testimonials
-          </span>
+      {/* Content area with padding */}
+      <div className="relative z-10 pt-20 sm:pt-28 pb-8">
+        <div className="max-w-7xl mx-auto px-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
+            viewport={{ once: true }}
+            className="flex flex-col items-center justify-center max-w-xl mx-auto mb-12"
+          >
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-gray-900 tracking-tight text-center mb-4">
+              Trusted by{" "}
+              <span
+                className="bg-clip-text text-transparent"
+                style={{
+                  backgroundImage:
+                    "linear-gradient(135deg, #3ba8ab 0%, #6bc5c5 40%, #ff9f7f 100%)",
+                }}
+              >
+                Founders & Investors
+              </span>
+            </h2>
+            <p className="text-gray-500 text-lg text-center">
+              See what the Verifiko community has to say about their experience.
+            </p>
+          </motion.div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-gray-900 tracking-tight text-center mb-4">
-            Trusted by{" "}
-            <span
-              className="bg-clip-text text-transparent"
-              style={{
-                backgroundImage:
-                  "linear-gradient(135deg, #3ba8ab 0%, #6bc5c5 40%, #ff9f7f 100%)",
-              }}
-            >
-              Founders & Investors
-            </span>
-          </h2>
-          <p className="text-gray-500 text-lg text-center">
-            See what the Verifiko community has to say about their experience.
-          </p>
-        </motion.div>
-
-        <div className="flex justify-center gap-6 [mask-image:linear-gradient(to_bottom,transparent,black_25%,black_75%,transparent)] max-h-[740px] overflow-hidden">
-          <TestimonialsColumn testimonials={firstColumn} duration={15} />
-          <TestimonialsColumn
-            testimonials={secondColumn}
-            className="hidden md:block"
-            duration={19}
-          />
-          <TestimonialsColumn
-            testimonials={thirdColumn}
-            className="hidden lg:block"
-            duration={17}
-          />
+          <div className="flex justify-center gap-6 [mask-image:linear-gradient(to_bottom,transparent,black_25%,black_75%,transparent)] max-h-[740px] overflow-hidden">
+            <TestimonialsColumn testimonials={firstColumn} duration={15} />
+            <TestimonialsColumn
+              testimonials={secondColumn}
+              className="hidden md:block"
+              duration={19}
+            />
+            <TestimonialsColumn
+              testimonials={thirdColumn}
+              className="hidden lg:block"
+              duration={17}
+            />
+          </div>
         </div>
       </div>
     </section>

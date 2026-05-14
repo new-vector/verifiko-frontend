@@ -5,6 +5,8 @@
   --foreground: #0f172a;
   --primary: #3ba8ab;
   --primary-foreground: #ffffff;
+  --gradient-color: #3ba8ab;
+  --sparkles-color: #3ba8ab;
   --card: #f8fafc;
   --card-foreground: #0f172a;
   --secondary: #f1f5f9;
@@ -51,6 +53,11 @@ body {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
